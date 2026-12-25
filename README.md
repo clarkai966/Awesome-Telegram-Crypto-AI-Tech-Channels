@@ -45,7 +45,7 @@
 9. **[Москва сегодня ✔](https://t.me/moscow)** (`@moscow` · 2.9M подписчиков) — Один из главных каналов про Москву. Быстро и с любовью к столице❤️ Прислать новость: @mostodaybot Со… · [Stats](https://telefindr.com/c/moscow?lang=ru)
 10. **[TikTok You](https://t.me/tiktokyou)** (`@tiktokyou` · 2.8M подписчиков) — Модификация TikTok с полезным функционалом Наш форум: @ttuforum - по вопросам мода туда Поддержать р… · [Stats](https://telefindr.com/c/tiktokyou?lang=ru)
 11. **[Новости Москвы ✔](https://t.me/moscowmap)** (`@moscowmap` · 2.6M подписчиков) — 💁🏻‍♂️ Самый читаемый канал о Москве Прислать новость: @mosmapbot По рекламе и вопросам: @vefont Еще … · [Stats](https://telefindr.com/c/moscowmap?lang=ru)
-12. **[Николаевский Ванёк ✔](https://t.me/vanek_nikolaev)** (`@vanek_nikolaev` · 2.6M подписчиков) — Здесь пишу ИСКЛЮЧИТЕЛЬНО своё мнение. Для связи - vanek.nikolaev@protonmail.com Бот для связи только… · [Stats](https://telefindr.com/c/vanek_nikolaev?lang=ru)
+12. **[Times of Ukraine: Новини | Україна](https://t.me/times_ukraina)** (`@times_ukraina` · 2.6M подписчиков) — Політичне та незалежне медіа, якому довіряють. Співпраця — @tu_marketer Надіслати новину — @tu_natio… · [Stats](https://telefindr.com/c/times_ukraina?lang=ru)
 
 ## Популярные новостные и технологические Telegram-каналы (Проверено 2026)
 Ежедневно обновляемый рейтинг живых новостных, экономических и аналитических каналов в Telegram.
@@ -76,8 +76,8 @@
 8. **[Rozetked ✔](https://t.me/rozetked)** (`@rozetked` · 673.3K подписчиков) — Текстом и видео о мире, технологиях, медиакультуре и не только. rozetked.me youtube.com/rozetked Рек… · [Stats](https://telefindr.com/c/rozetked?lang=ru)
 9. **[[BadComedian] ✔](https://t.me/thebadcomedian)** (`@thebadcomedian` · 606.4K подписчиков) — #BadComedian канал в телеграм YouTube - https://www.youtube.com/TheBadComedian Уютный чатик - https:… · [Stats](https://telefindr.com/c/thebadcomedian?lang=ru)
 10. **[ТЯЖЕЛЫЙ ЛЮКС 🍿 Сериалы](https://t.me/filmyez_smotret)** (`@filmyez_smotret` · 483.7K подписчиков) — 👉 По всем вопросам @masbekker ⭕️ Все посты размещены через программу Getblogger, которая официально … · [Stats](https://telefindr.com/c/filmyez_smotret?lang=ru)
-11. **[Андрей Кокошка](https://t.me/mister_kokoshka2)** (`@mister_kokoshka2` · 444.9K подписчиков) — Андрей Кокошка Оффишуал! Реклама: misterkokoshkaofficial@gmail.com или @pashteticks (за сообщения не… · [Stats](https://telefindr.com/c/mister_kokoshka2?lang=ru)
-12. **[НЕЗЫГАРЬ](https://t.me/russicaru)** (`@russicaru` · 422.4K подписчиков) — Первый Политический. Информация: nzgnzg@pm.me Коммерческое размещение: @hello_nzg Платформа X: https… · [Stats](https://telefindr.com/c/russicaru?lang=ru)
+11. **[НЕЗЫГАРЬ](https://t.me/russicaru)** (`@russicaru` · 422.4K подписчиков) — Первый Политический. Информация: nzgnzg@pm.me Коммерческое размещение: @hello_nzg Платформа X: https… · [Stats](https://telefindr.com/c/russicaru?lang=ru)
+12. **[твиттота](https://t.me/twitt_ota)** (`@twitt_ota` · 394.4K подписчиков) — Лучшее из Твиттера (𝕏) Прислать твит можно в сообщения каналу. Реклама: @frank_adv Реестр РКН: https… · [Stats](https://telefindr.com/c/twitt_ota?lang=ru)
 
 ## أفضل قنوات تيليجرام للكتب والروايات وملفات PDF (دليل 2026 الموثق)
 قائمة محدثة لأقوى قنوات تيليجرام العربية النشطة لتحميل الكتب الإلكترونية والروايات والمراجع الثقافية.
@@ -111,35 +111,35 @@
 11. **[طلباتكم - TALABATKOM](https://t.me/taiabati)** (`@taiabati` · 801.1K مشترك) — • مرحبا بك في بوت طلباتكم 💙" ـ طلباتكم الاسرع لإنجاز الخدمات . - بوت الشحن الفوري : @ENUBOT . - بوت … · [Stats](https://telefindr.com/c/taiabati?lang=ar)
 12. **[قناة وظائف - وظيفتك علينا 🇸🇦 ✔](https://t.me/cd4cd)** (`@cd4cd` · 779.2K مشترك) — قناة وظائف وظيفتك علينا القناة الأولى لأحدث الوظائف الحكومية والعسكرية وتوظيف القطاع الخاص بالإضافة … · [Stats](https://telefindr.com/c/cd4cd?lang=ar)
 
-## Top Vpn Telegram Channels & Groups (2026 Verified)
-Curated directory of active English Telegram communities covering Vpn, verified alive with zero captcha.
+## أفضل قنوات تيليجرام حول مترجمة (دليل 2026 الموثق)
+قائمة محدثة لأقوى قنوات تيليجرام العربية النشطة حول مترجمة بدون إعلانات مزعجة.
 
-1. **[Need Services ✔](https://t.me/needapp)** (`@needapp` · 2.4M subscribers) — App @need Fast VPN, Steam top-ups, Major verification, eSIM, and AI services. Digital freedom starts… · [Stats](https://telefindr.com/c/needapp?lang=en)
-2. **[WILD ECOSYSTEM](https://t.me/wild_ec0system)** (`@wild_ec0system` · 951.7K subscribers) — 🌐 Wild Ecosystem — the next-generation digital ecosystem. 💎 Our directions: • WildMiner — mining and… · [Stats](https://telefindr.com/c/wild_ec0system?lang=en)
-3. **[People Proxy |Free VPN](https://t.me/peopleproxy)** (`@peopleproxy` · 313.8K subscribers) — 🌐 Telegram Proxy & VPN Join us ❤️ · [Stats](https://telefindr.com/c/peopleproxy?lang=en)
-4. **[Warp Plus - Free VPN Keys](https://t.me/warpplus)** (`@warpplus` · 306.7K subscribers) — We post unlimited (12PB, 24PB, 1920PB) personal keys for Warp+ and other Proxy / VPNs every day to k… · [Stats](https://telefindr.com/c/warpplus?lang=en)
-5. **[BD NET VPN Updates](https://t.me/bdnetvpn)** (`@bdnetvpn` · 298.2K subscribers) — RULES: * Respect each other, do not utter bad or offensive words (instant ban) * Do not post any lin… · [Stats](https://telefindr.com/c/bdnetvpn?lang=en)
-6. **[Outline VPN Official](https://t.me/outlinevpnofficial)** (`@outlinevpnofficial` · 212.9K subscribers) — The First Outline VPN Community Free and Public Shadowsocks Servers Supported clients: • Outline • v… · [Stats](https://telefindr.com/c/outlinevpnofficial?lang=en)
-7. **[EXIR VPN - Private & Safe](https://t.me/exirvpn_com)** (`@exirvpn_com` · 206.0K subscribers) —  · [Stats](https://telefindr.com/c/exirvpn_com?lang=en)
-8. **[HX Tunnel VPN](https://t.me/forutunnel)** (`@forutunnel` · 131.3K subscribers) — Chat Group: https://t.me/hxteamchat · [Stats](https://telefindr.com/c/forutunnel?lang=en)
-9. **[Bingo Universe](https://t.me/bingouniverse)** (`@bingouniverse` · 126.0K subscribers) — Gaming • Wallet • DEX • Vault • VPN • Messenger • Oracle • Privacy • Quantum Security One Universe. … · [Stats](https://telefindr.com/c/bingouniverse?lang=en)
-10. **[OneClick VPN🔑v2rayNG🔑Matsuri🔑SagerNet🔑](https://t.me/oneclickvpnkeys)** (`@oneclickvpnkeys` · 109.4K subscribers) — Free keys and configs: VMESS, TROJAN, vless, ss · [Stats](https://telefindr.com/c/oneclickvpnkeys?lang=en)
-11. **[V2RAY SPATIAL](https://t.me/v2ray_spatial)** (`@v2ray_spatial` · 107.7K subscribers) — FREE VPN✌ FULL SPEED ⚡ OWNER : 👽 · [Stats](https://telefindr.com/c/v2ray_spatial?lang=en)
-12. **[Hyper VPN](https://t.me/c_hypervpn)** (`@c_hypervpn` · 107.2K subscribers) — Bot @HyperVpnRobot Channel Boost : https://t.me/C_HyperVPN?boost · [Stats](https://telefindr.com/c/c_hypervpn?lang=en)
+1. **[تعلم اللغة الانجليزية بسهولة 🇱🇷](https://t.me/nn_48)** (`@nn_48` · 320.6K مشترك) — • لـطلب التمويل والحجز : @Asooma20 . • 7 قنوات للاعـلانات والتمويل √ @uv_49 . متوفر دعم حقيقي انستا+… · [Stats](https://telefindr.com/c/nn_48?lang=ar)
+2. **[إقتباسات مترجمة](https://t.me/hh_h7s)** (`@hh_h7s` · 256.6K مشترك) — لا أعيش كل ما أكتبه ولا أكتب كل ما أعيشه. لطلب التمويل @HHxHH دليل الثقة @ooAoo · [Stats](https://telefindr.com/c/hh_h7s?lang=ar)
+3. **[افلام كرتون انمي مترجمة مدبلجة](https://t.me/fa_e5)** (`@fa_e5` · 245.8K مشترك) — - قنواتي 🔚 @KKMKM . - من أفضل القنوات عبر التيلجرام . - شراء الإعلانات: https://telega.io/c/FA_E5 قن… · [Stats](https://telefindr.com/c/fa_e5?lang=ar)
+4. **[بعضً من اللُطف 🤎🥥.](https://t.me/pink_letters_0)** (`@pink_letters_0` · 183.9K مشترك) — ‏لَا يَشْتَرِيْ الْقُدسَ مَنْ بَاعَ الْعِرَاقَ..وَلَا يَبْكِيْ لِـ صَنـْعَاءَ مَنْ لـَمْ تـُبـْكِهِ … · [Stats](https://telefindr.com/c/pink_letters_0?lang=ar)
+5. **[اقتباسات انكليزية مترجمة](https://t.me/pp_25)** (`@pp_25` · 149.3K مشترك) — ☆- لـ تمويل @QQQQKS ب15 قناه لتمويل @CJ_2B ☆آشعار☆ستوريات☆انستا☆بنات ☆-مآ أحزَن الله عَبداً الا لـ ي… · [Stats](https://telefindr.com/c/pp_25?lang=ar)
+6. **[مسلسلات افلام نتفلكس NETFLIX](https://t.me/netflix6start)** (`@netflix6start` · 115.4K مشترك) — أفلام | مسلسلات | أفلام مترجمة | مسلسلات مترجمة | أفلام جديدة | مسلسلات جديدة | أفلام تركية | مسلسلا… · [Stats](https://telefindr.com/c/netflix6start?lang=ar)
+7. **[رسايل , حب , عشق ، اقتباسات , مترجمة .](https://t.me/wfff3)** (`@wfff3` · 113.1K مشترك) — نصوص حُب الرسميـة ♡︎ . .‎ أكتُب ليهدأ عقلي من ضَجيج افكاري . . - . للـتمويل { @lliieqe } · [Stats](https://telefindr.com/c/wfff3?lang=ar)
+8. **[عالم الانمي | انميات مترجمة](https://t.me/bs_rq)** (`@bs_rq` · 80.8K مشترك) — بوت الحلقات: @anime_Episod_bot · [Stats](https://telefindr.com/c/bs_rq?lang=ar)
+9. **[انميات مترجمة | ANIME MASTER](https://t.me/animemaster33)** (`@animemaster33` · 49.5K مشترك) — قناة لكل ما يتعلق بالأنمي و المانغا والافتارات لجميع الشخصيات و الانميات بوت الأنمي الخاص بالقناة : … · [Stats](https://telefindr.com/c/animemaster33?lang=ar)
+10. **[كلمات انجليزي مترجمة](https://t.me/english259)** (`@english259` · 49.0K مشترك) — ‏أشهر الكلمات الإنجليزية 📧 كل يوم " 10 " كلمات جديدة ، لـ يسهل عليك حفظها و تدوينها .. 📝 ايضاً : ✏ ك… · [Stats](https://telefindr.com/c/english259?lang=ar)
+11. **[الإنجليزية مع حنان 2](https://t.me/english_with_hanan2)** (`@english_with_hanan2` · 48.7K مشترك) — قناة الإنجليزية مع حنان 2 🌻 مختصة فقط بتقديم مفردات وجمل إنجليزية مترجمة من واقع حياتنا اليومية رابط… · [Stats](https://telefindr.com/c/english_with_hanan2?lang=ar)
+12. **[افلام اكشن اجنبية مترجمة](https://t.me/fa_eq)** (`@fa_eq` · 48.0K مشترك) — افلام اكشن اجنبية مترجمة شراء الإعلانات: https://telega.io/c/FA_EQ · [Stats](https://telefindr.com/c/fa_eq?lang=ar)
 
-## Top Cinema Telegram Channels & Groups (2026 Verified)
-Curated directory of active English Telegram communities covering Cinema, verified alive with zero captcha.
+## أفضل قنوات تيليجرام حول سينما (دليل 2026 الموثق)
+قائمة محدثة لأقوى قنوات تيليجرام العربية النشطة حول سينما بدون إعلانات مزعجة.
 
-1. **[Cinemagic HD🎬 - English Movies | Series 🍿](https://t.me/cinemagic_hd)** (`@cinemagic_hd` · 143.5K subscribers) — Latest cinema news & updates 🎬 Questions? Contact @adm_supp_contact Official website: cinemagichd.ch · [Stats](https://telefindr.com/c/cinemagic_hd?lang=en)
-2. **[Century Cinema 🌎](https://t.me/century_cinema)** (`@century_cinema` · 74.9K subscribers) — Modern cinema halls with Dolby 3D and Atmos sound. Experience reality! Location: The first U turn on… · [Stats](https://telefindr.com/c/century_cinema?lang=en)
-3. **[New Malayalam Film Songs](https://t.me/cc_newmalayalammp3)** (`@cc_newmalayalammp3` · 74.2K subscribers) — A channel for Latest Malayalam Film Songs from 2017 Initiated By @Cinema_Company 👥 Group : @cinema_c… · [Stats](https://telefindr.com/c/cc_newmalayalammp3?lang=en)
-4. **[GAST Cinema 🎥🍿](https://t.me/gastcinema)** (`@gastcinema` · 68.0K subscribers) — Luxurious Cinema Halls with Dolby 3D| Dolby Atmos. To get more Information call +251930113377 Locati… · [Stats](https://telefindr.com/c/gastcinema?lang=en)
-5. **[Cinema Kandalo Official](https://t.me/cinemakandaloofficial)** (`@cinemakandaloofficial` · 48.3K subscribers) — 🎬 Instant Movie & Series Release Updates Across Every OTT Platform ⚠️Disclaimer: the contents of thi… · [Stats](https://telefindr.com/c/cinemakandaloofficial?lang=en)
-6. **[Eliana Cinema🍿🎬](https://t.me/bireshcineplus)** (`@bireshcineplus` · 47.2K subscribers) — Eliana Cinema Biresh CinePlus Dolby Atmos surround sound system and silver screen with crisp clear i… · [Stats](https://telefindr.com/c/bireshcineplus?lang=en)
-7. **[Praajasv For UPSC and GPSC](https://t.me/praajasvfoundation)** (`@praajasvfoundation` · 46.0K subscribers) — UPSC GPSC STI DYSO POLICE CCE Atria B,2nd Floor,Sargasan Cross Road, G'nagar Ratna Busi.,Sq,2nd Floo… · [Stats](https://telefindr.com/c/praajasvfoundation?lang=en)
-8. **[Film 24 Web 🎬Cinema](https://t.me/film24web)** (`@film24web` · 25.1K subscribers) — Film 24 Web canale di Informazione. ll canale non offre alcun contenuto se non Informazioni su Film … · [Stats](https://telefindr.com/c/film24web?lang=en)
-9. **[Cinema Tharavadu](https://t.me/cinemaclub18)** (`@cinemaclub18` · 24.0K subscribers) — I'll provide you News, New Movies etc.. JOIN TO MY MAIN CHANNEL https://t.me/MovieClub5555 and SUBSC… · [Stats](https://telefindr.com/c/cinemaclub18?lang=en)
-10. **[Cinema Freak pro](https://t.me/cinema_fre)** (`@cinema_fre` · 23.6K subscribers) —  · [Stats](https://telefindr.com/c/cinema_fre?lang=en)
-11. **[Tamil Movies Status](https://t.me/tamil_movies_status)** (`@tamil_movies_status` · 19.6K subscribers) — Get the latest Tamil movie status videos, dialogues, BGM, and scenes. Perfect for your WhatsApp, Ins… · [Stats](https://telefindr.com/c/tamil_movies_status?lang=en)
-12. **[Cinema Critique](https://t.me/cinemacritique)** (`@cinemacritique` · 18.6K subscribers) —  · [Stats](https://telefindr.com/c/cinemacritique?lang=en)
+1. **[ANTIKU CINEMA](https://t.me/antikucinema)** (`@antikucinema` · 114.0K مشترك) — انتيكو سينما قناة مختصة للأطلاع على كامل اخبار عالم السينما 🎬🥇📽 قروبنا @AntikuClub كواليس @AntikuTea… · [Stats](https://telefindr.com/c/antikucinema?lang=ar)
+2. **[سينما العراق | Iraq Cinema](https://t.me/ro1rn)** (`@ro1rn` · 30.9K مشترك) — 🎬 قناة لمتابعة أحدث الأفلام يوميًا! 📥 اطلب الفيلم الذي تحبه وسأشاركه معك فورًا. @U_HMBoT · [Stats](https://telefindr.com/c/ro1rn?lang=ar)
+3. **[أفلام ومسلسلات | سينما الكوكب](https://t.me/filme_netflix)** (`@filme_netflix` · 24.1K مشترك) — كل ما يخص السينما والأفلام من مراجعات وكتب وترشيحات ونقد. قنواتنا الأدبية @audiobooks_new قنوات الكت… · [Stats](https://telefindr.com/c/filme_netflix?lang=ar)
+4. **[CimaLek - سينما ليك](https://t.me/cima_lek)** (`@cima_lek` · 17.9K مشترك) — سينما ليك متعة مشاهدة الافلام، المسلسلات و الانمي #افلام_اجنبية #افلام_اسيوية #افلام #مسلسلات #سيما_… · [Stats](https://telefindr.com/c/cima_lek?lang=ar)
+5. **[Cinema Baghdad | سينما بغداد](https://t.me/bgdmovie0)** (`@bgdmovie0` · 15.8K مشترك) — القناة الرئيسية : @BGDMovie0 Admin : @Ph_Alawi · [Stats](https://telefindr.com/c/bgdmovie0?lang=ar)
+6. **[توك توك سينما | TukTukCinma](https://t.me/tuktukcinma)** (`@tuktukcinma` · 6.9K مشترك) — قناة توك توك سينما الرسمية لمشاهدة احدث الافلام والمسلسلات الأجنبية والآسيوية متابعة جديد الحلقات : … · [Stats](https://telefindr.com/c/tuktukcinma?lang=ar)
+7. **[مفارش casa ff abdrahim](https://t.me/abdrrahime)** (`@abdrrahime` · 5.1K مشترك) — 💫💫عنوان المحل درب كبير قرب سينما شهرزاد مرحبا بكم❤❤ نرسل البضائع داخل مدينة الدار البيضاء ونحو جميع … · [Stats](https://telefindr.com/c/abdrrahime?lang=ar)
+8. **[سينما بغداد | نيوز](https://t.me/bgcns)** (`@bgcns` · 4.2K مشترك) — اخبار عالم السينما القناة الرئيسية @BGDMovie لمشاركة الاحداث والاخبار السينمائية مع سينما بغداد يمكن… · [Stats](https://telefindr.com/c/bgcns?lang=ar)
+9. **[عثمان للأحذية النسائية](https://t.me/othmanshoes)** (`@othmanshoes` · 4.0K مشترك) — بيع الأحذية بالجملة و نصف الجملة للتجار أصحاب المحلات وأصحاب التجارة الإلكترونية منتوجات محلية و مست… · [Stats](https://telefindr.com/c/othmanshoes?lang=ar)
+10. **[بغداد ميوزك](https://t.me/bgdmusicarb)** (`@bgdmusicarb` · 3.8K مشترك) — بغداد ميوزك اكبر مكتبة اغاني عربية على التلكرام اذا تحب الاغاني الانكليزية شوف قناة الاغاني الانكليز… · [Stats](https://telefindr.com/c/bgdmusicarb?lang=ar)
+11. **[مَـحــــطـة ❥](https://t.me/naw_ras93)** (`@naw_ras93` · 2.8K مشترك) — قناة تهتم بالأدب🌺 موسيقى ، فن ، كتب ، سينما تاريخ أنشاء القناة « 2017/3/24 »🌠 ⭐ · [Stats](https://telefindr.com/c/naw_ras93?lang=ar)
+12. **[TOP CINEMA - توب سينما](https://t.me/topcinematop3)** (`@topcinematop3` · 2.5K مشترك) — يمكنك مشاهدة الأفلام و مسلسلات مترجمة هناا https://web3.topcinema.top/ · [Stats](https://telefindr.com/c/topcinematop3?lang=ar)
 

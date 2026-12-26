@@ -111,22 +111,6 @@
 11. **[قناة وظائف - وظيفتك علينا 🇸🇦 ✔](https://t.me/cd4cd)** (`@cd4cd` · 778.8K مشترك) — قناة وظائف وظيفتك علينا القناة الأولى لأحدث الوظائف الحكومية والعسكرية وتوظيف القطاع الخاص بالإضافة … · [Stats](https://telefindr.com/c/cd4cd?lang=ar)
 12. **[الجامعات الحكومية والأهلية](https://t.me/medical_cours1)** (`@medical_cours1` · 770.1K مشترك) — تبليغات الجامعات وأخبار وزارة التعليم والتربية والصحة للإعلانات @Medicall1_bot مكتبة للكتب الطبية 👇 … · [Stats](https://telefindr.com/c/medical_cours1?lang=ar)
 
-## Top Mega Telegram Channels & Groups (2026 Verified)
-Curated directory of active English Telegram communities covering Mega, verified alive with zero captcha.
-
-1. **[Come Sports Fantasy Official Group](https://t.me/comesportsfantasyofficial)** (`@comesportsfantasyofficial` · 67.7K subscribers) — The Real-Money Fantasy Comeback • Same gameplay & rules • Mega & head-to-head real-money contests • … · [Stats](https://telefindr.com/c/comesportsfantasyofficial?lang=en)
-2. **[Utopian Leaks](https://t.me/utopianleaks)** (`@utopianleaks` · 64.4K subscribers) — Join for more Latest MEGA drops every day 🔥🔥🔥🔥🔥🔥 Contact: leaksareforeveryone@proton.me · [Stats](https://telefindr.com/c/utopianleaks?lang=en)
-3. **[🫟Oasis Nyx ™️ The Mega Platform🇬🇭](https://t.me/the_megaplatform)** (`@the_megaplatform` · 36.5K subscribers) — OASIS_NYX™️ Welcome to THE OASIS- PSYCHOTHREAT #THEMEGAPLATFORM 🌠. Oasis_nyx ™️ Big TON Community (T… · [Stats](https://telefindr.com/c/the_megaplatform?lang=en)
-4. **[Mega Signals Group](https://t.me/mega_pump_group)** (`@mega_pump_group` · 30.1K subscribers) — Cryptocurrency's #1 and biggest signal group! @Johncarasca All signals are free! We will never ask f… · [Stats](https://telefindr.com/c/mega_pump_group?lang=en)
-5. **[MEGA BIM](https://t.me/bimsociety)** (`@bimsociety` · 24.8K subscribers) — 🧱We Construct the Foundations of the Future 🏗 Our Services @MEGABIMStudio · [Stats](https://telefindr.com/c/bimsociety?lang=en)
-6. **[Mega House | O'zbegim](https://t.me/mega_house_uzbegim)** (`@mega_house_uzbegim` · 21.2K subscribers) — O'zbegim va Guliston 2 loyihasidan xonadon xarid qilish uchun biz bilan bog'laning👇 ☎️+998781138778 · [Stats](https://telefindr.com/c/mega_house_uzbegim?lang=en)
-7. **[MEGA FILES](https://t.me/megabundlefiles)** (`@megabundlefiles` · 20.9K subscribers) — Main Channel - https://t.me/megacoursenew · [Stats](https://telefindr.com/c/megabundlefiles?lang=en)
-8. **[MEGA KIMYO ILMI | SOTVOLDIYEV AKRAMJON](https://t.me/mega_kimyo_ilmi)** (`@mega_kimyo_ilmi` · 20.4K subscribers) — MUNDARIJASI 👉https://t.me/MEGA_KIMYO_ILMI/28255 Reklama xizmati @MEGA_KIMYO_REKLAMA Kimyo aqlli bot … · [Stats](https://telefindr.com/c/mega_kimyo_ilmi?lang=en)
-9. **[WinGo Channel 🎯](https://t.me/wingonews)** (`@wingonews` · 17.8K subscribers) — 💸 Win Mega Jackpots！ 💰 Invite to Earn Bonus&Commi 🎁 Daily Login Bonus 🎰 𝐏𝐥𝐚𝐲： @WinGo_funBot · [Stats](https://telefindr.com/c/wingonews?lang=en)
-10. **[MEGA BIM Society 👷🏻](https://t.me/megabimsociety)** (`@megabimsociety` · 15.6K subscribers) — The Leadership in the AEC industry www.MEGA-BIM.com · [Stats](https://telefindr.com/c/megabimsociety?lang=en)
-11. **[15-dekabr | Mega aksiya taqdimoti | Turkiston Building](https://t.me/mega_aksiya_buxoro)** (`@mega_aksiya_buxoro` · 15.6K subscribers) — Bu kanalda 15-dekabr kuni soat 20:00 da Buxoro shahridagi Turkiston qurilish kompaniyasining Mega ak… · [Stats](https://telefindr.com/c/mega_aksiya_buxoro?lang=en)
-12. **[3ds Max TutoRials and MeGa InteRior DesiGn](https://t.me/maxtutorials)** (`@maxtutorials` · 14.8K subscribers) — https://t.me/MeGa_InteRior_Design · [Stats](https://telefindr.com/c/maxtutorials?lang=en)
-
 ## Latest Multi-Language Verified Topic Directories
 
 - **[EN]** [Top Mega Telegram Channels & Groups (2026 Verified)](https://telegra.ph/Top-Mega-Telegram-Channels--Groups-2026-Verified-12-26) · [Directory](https://telefindr.com/topic/en/mega)

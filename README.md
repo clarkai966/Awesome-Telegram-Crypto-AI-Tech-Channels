@@ -111,8 +111,25 @@
 11. **[طلباتكم - TALABATKOM](https://t.me/taiabati)** (`@taiabati` · 802.1K مشترك) — • مرحبا بك في بوت طلباتكم 💙" ـ طلباتكم الاسرع لإنجاز الخدمات . - بوت الشحن الفوري : @ENUBOT . - بوت … · [Stats](https://telefindr.com/c/taiabati?lang=ar)
 12. **[قناة وظائف - وظيفتك علينا 🇸🇦 ✔](https://t.me/cd4cd)** (`@cd4cd` · 778.1K مشترك) — قناة وظائف وظيفتك علينا القناة الأولى لأحدث الوظائف الحكومية والعسكرية وتوظيف القطاع الخاص بالإضافة … · [Stats](https://telefindr.com/c/cd4cd?lang=ar)
 
+## Top Clash Telegram Channels & Groups (2026 Verified)
+Curated directory of active English Telegram communities covering Clash, verified alive with zero captcha.
+
+1. **[Pirate Clash Official Channel](https://t.me/pirateclashchannel)** (`@pirateclashchannel` · 308.5K subscribers) — Twitter: https://twitter.com/PirateClash_HQ TG Channel: @PirateClashChannel TG Community: @PirateCla… · [Stats](https://telefindr.com/c/pirateclashchannel?lang=en)
+2. **[Null's Brawl | Null's Clash | Null's Royale Private Servers](https://t.me/nulls_eng)** (`@nulls_eng` · 201.6K subscribers) — Null's — one of the most popular private servers for Brawl, Clash, Royale and other! Download: https… · [Stats](https://telefindr.com/c/nulls_eng?lang=en)
+3. **[CRYPTO MONSTER CLASH](https://t.me/cryptomonsterclashglobal)** (`@cryptomonsterclashglobal` · 22.0K subscribers) — All-in-One Crypto Marketing Platform for Blockchain Projects. Growth for the Next Generation of Bloc… · [Stats](https://telefindr.com/c/cryptomonsterclashglobal?lang=en)
+4. **[Crypto Clash](https://t.me/cryptoclashglobal)** (`@cryptoclashglobal` · 20.2K subscribers) — Make big moves with the smarter all-in-one Marketing Platform built for growing blockchain projects.… · [Stats](https://telefindr.com/c/cryptoclashglobal?lang=en)
+5. **[Clash-Party channel](https://t.me/mihomopartychannel)** (`@mihomopartychannel` · 16.6K subscribers) —  · [Stats](https://telefindr.com/c/mihomopartychannel?lang=en)
+6. **[JULTOUR 𐂡' OPEN](https://t.me/jultour)** (`@jultour` · 15.6K subscribers) — ㅤkarasuno and nekoma are rival high ㅤschool volleyball teams in haikyuu, ㅤbound by the legendary dum… · [Stats](https://telefindr.com/c/jultour?lang=en)
+7. **[Clash Projects !!](https://t.me/clashprojects)** (`@clashprojects` · 11.2K subscribers) — Building things that work (mostly). Github - https://github.com/ajisth69 Discussion - @clashdiscussi… · [Stats](https://telefindr.com/c/clashprojects?lang=en)
+8. **[BSRE1](https://t.me/bsre1)** (`@bsre1` · 9.1K subscribers) — Buy our Clash Royale and Brawl Stars cheats in https://t.me/regeared_bot · [Stats](https://telefindr.com/c/bsre1?lang=en)
+9. **[Clash of Clans / Royale](https://t.me/clash)** (`@clash` · 8.8K subscribers) — Clash of Clans / Clash Royale - about gaming @rational · [Stats](https://telefindr.com/c/clash?lang=en)
+10. **[SKY Play_Clash Row](https://t.me/clashrow_chat)** (`@clashrow_chat` · 7.9K subscribers) — Please join @clashrow_kr · [Stats](https://telefindr.com/c/clashrow_chat?lang=en)
+11. **[Clash by Clash Channel](https://t.me/clashbyclash)** (`@clashbyclash` · 7.1K subscribers) — Fully open source and open to community audit. · [Stats](https://telefindr.com/c/clashbyclash?lang=en)
+12. **[Clash Royale](https://t.me/clash_royale)** (`@clash_royale` · 7.0K subscribers) — Clash Royale is a real-time, head-to-head battle game set in the Clash Universe. Welcome to the Aren… · [Stats](https://telefindr.com/c/clash_royale?lang=en)
+
 ## Latest Multi-Language Verified Topic Directories
 
+- **[EN]** [Top Clash Telegram Channels & Groups (2026 Verified)](https://telegra.ph/Top-Clash-Telegram-Channels--Groups-2026-Verified-12-28) · [Directory](https://telefindr.com/topic/en/clash)
 - **[EN]** [Top Linux Telegram Channels & Groups (2026 Verified)](https://telegra.ph/Top-Linux-Telegram-Channels--Groups-2026-Verified-12-27) · [Directory](https://telefindr.com/topic/en/linux)
 - **[EN]** [Top Docker Telegram Channels & Groups (2026 Verified)](https://telegra.ph/Top-Docker-Telegram-Channels--Groups-2026-Verified-12-27) · [Directory](https://telefindr.com/topic/en/docker)
 - **[EN]** [Top Terabox Telegram Channels & Groups (2026 Verified)](https://telegra.ph/Top-Terabox-Telegram-Channels--Groups-2026-Verified-12-26) · [Directory](https://telefindr.com/topic/en/terabox)
@@ -142,5 +159,4 @@
 - **[AR]** [أفضل قنوات تيليجرام حول قناة الشيخ (دليل 2026 الموثق)](https://telegra.ph/أفضل-قنوات-تيليجرام-حول-قناة-الشيخ-دليل-2026-الموثق-12-25) · [Directory](https://telefindr.com/topic/ar/qnah-alshykh)
 - **[EN]** [Top React Telegram Channels & Groups (2026 Verified)](https://telegra.ph/Top-React-Telegram-Channels--Groups-2026-Verified-12-25) · [Directory](https://telefindr.com/topic/en/react)
 - **[EN]** [Top Netflix Telegram Channels & Groups (2026 Verified)](https://telegra.ph/Top-Netflix-Telegram-Channels--Groups-2026-Verified-12-25) · [Directory](https://telefindr.com/topic/en/netflix)
-- **[EN]** [Top Astra Telegram Channels & Groups (2026 Verified)](https://telegra.ph/Top-Astra-Telegram-Channels--Groups-2026-Verified-12-25) · [Directory](https://telefindr.com/topic/en/astra)
 
